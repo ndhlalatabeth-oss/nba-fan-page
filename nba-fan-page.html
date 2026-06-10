@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>NBA Fan Page</title>
+    <style>
+      body {
+        background-color: #552583;
+        text-align: center;
+        font-family: Arial;
+      }
+      h1 {
+        color: #FDB927;
+        font-size: 50px;
+      }
+      h2 { color: white; }
+      p {
+        color: white;
+        font-size: 18px;
+      }
+      ul {
+        background-color: #FDB927;
+        width: 300px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 10px;
+        list-style: none;
+      }
+      li {
+        font-size: 18px;
+        padding: 5px;
+        font-weight: bold;
+      }
+      button {
+        padding: 15px 30px;
+        font-size: 18px;
+        background-color: purple;
+        color: yellow;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 10px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1 id="mainTitle">🏀 NBA Fan Page</h1>
+    <p id="mainText">The best sport in the world!</p>
+
+    <h2>Top Players</h2>
+    <ul>
+      <li>LeBron James</li>
+      <li>Stephen Curry</li>
+      <li>Kevin Durant</li>
+      <li>Giannis</li>
+    </ul>
+
+    <br>
+    <button onclick="hypeMe()">Hype Me Up! 🔥</button>
+    <button onclick="nbaQuiz()">NBA Quiz! 🏀</button>
+
+    <script>
+      function hypeMe() {
+        document.getElementById("mainTitle").innerHTML = "LAKERS NATION! 🏀👑";
+        document.getElementById("mainText").innerHTML = "Purple and Gold FOREVER! 💜💛";
+        document.getElementById("mainTitle").style.color = "white";
+      }
+
+      function nbaQuiz() {
+        let answer = prompt("Which team has the most NBA championships?");
+
+        if (answer === "lakers") {
+          alert("CORRECT!! 🎉 Lakers with 17 championships! 👑");
+        } else {
+          alert("Wrong! It's the Lakers with 17 championships! 🏀");
+        }
+      }
+    </script>
+
+  </body>
+</html>
